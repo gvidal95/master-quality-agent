@@ -13,6 +13,6 @@ Discovery (U1)  →  Delivery Team (U2)  →  Quality Agent (U3)  →  paquete l
 
 # Entregables
 
-Reflexión del proyecto -> reflexion.md
-Evidencia de la demo del gate -> gate-test.md
-Servicio citasalud -> ./examples/master-citasalud-service-main
+- Reflexión del proyecto → reflexion.md
+- Evidencia de la demo del gate → gate-test.md
+- Servicio citasalud → ./examples/master-citasalud-service-main
